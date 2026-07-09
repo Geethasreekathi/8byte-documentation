@@ -1,9 +1,9 @@
-# 8byte DevOps Assignment — Documentation
+# DevOps Documentation
 
-This repo documents the infrastructure, architecture, and operational practices for the 8byte DevOps assignment. The actual code lives in two sibling repos:
+This repo documents the infrastructure, architecture, and operational practices for the setup described here. The actual code lives in two sibling repos:
 
-- **8byte-devops-assignment** — Terraform infra, the sample Flask app, and the GitHub Actions CI/CD pipeline
-- **8byte-grafana** — Grafana dashboards-as-code + the scripts that push them to Grafana Cloud
+- **Terraform infrastructure** — Terraform infra, the sample Flask app, and the GitHub Actions CI/CD pipeline
+- **Grafana dashboards** — Grafana dashboards-as-code + the scripts that push them to Grafana Cloud
 
 
 ## How to set up and run the infrastructure
